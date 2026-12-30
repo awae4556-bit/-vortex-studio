@@ -1,0 +1,6 @@
+{
+  "name": "Vortex Studio",
+  "description": "Professional AI-powered multi-track video editing studio for Android with timeline editing, color grading, keyframes, audio mixing, Gemini AI studio, cloud sync, and real MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
